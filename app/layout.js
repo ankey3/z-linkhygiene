@@ -2,7 +2,7 @@ import Script from "next/script";
 import "./globals.css";
 
 // Set your Google AdSense Publisher ID here for SSR <head> script injection
-const ADSENSE_PUBLISHER_ID = ""; // e.g. "ca-pub-1234567890123456"
+const ADSENSE_PUBLISHER_ID = "ca-pub-3167331009919004";
 
 export const metadata = {
   title: "LinkHygiene — Free AI Broken Link Checker & Full-Domain SEO Auditor",

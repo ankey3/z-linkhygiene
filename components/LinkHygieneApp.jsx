@@ -14,9 +14,9 @@ const BRAND_LOGO = "/logo.png";
 // 2. Backend Audit API: Set auditApiEndpoint to your own server/proxy route (e.g. "/api/audit")
 //    so API keys stay securely on your server and never in browser code.
 const ADSENSE_CONFIG = {
-  enabled: false,
+  enabled: true,
   autoAds: true,
-  publisherId: "", // e.g. "ca-pub-1234567890123456"
+  publisherId: "ca-pub-3167331009919004",
   slots: {
     landingBanner: { enabled: true, slotId: "" }, // e.g. "1111111111"
     resultsTop: { enabled: true, slotId: "" },    // e.g. "2222222222"
