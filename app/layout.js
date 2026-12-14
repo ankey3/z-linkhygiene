@@ -81,6 +81,19 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        <Script
+          id="gtm-script"
+          async
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-59ZGT8PK"
+        />
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
         {validPub && (
           <Script
             id="adsense-init"
